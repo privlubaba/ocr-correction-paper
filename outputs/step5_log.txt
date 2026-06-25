@@ -1,0 +1,43 @@
+Held-out set: 70 samples
+
+Running Tesseract on held-out set...
+  OCR: 0/70
+  OCR: 10/70
+  OCR: 20/70
+  OCR: 30/70
+  OCR: 40/70
+  OCR: 50/70
+  OCR: 60/70
+Tesseract OCR on held-out done.
+
+Running LLM corrections (Systems 2 & 3)...
+  Corrected 0/70
+  Corrected 10/70
+  Corrected 20/70
+  Corrected 30/70
+  Corrected 40/70
+  Corrected 50/70
+  Corrected 60/70
+
+══ RESULTS SUMMARY ══
+
+System 1 — Raw OCR
+  arabic       CER: 23.06%  WER: 38.46%  BLEU: 43.33  (n=6)
+  english      CER: None%  WER: None%  BLEU: None  (n=0)
+  bilingual    CER: None%  WER: None%  BLEU: None  (n=0)
+  all          CER: 23.06%  WER: 38.46%  BLEU: 43.33  (n=70)
+
+System 2 — Zero-Shot Mono
+  arabic       CER: 33.92%  WER: 40.66%  BLEU: 45.81  (n=6)
+  english      CER: None%  WER: None%  BLEU: None  (n=0)
+  bilingual    CER: None%  WER: None%  BLEU: None  (n=0)
+  all          CER: 33.92%  WER: 40.66%  BLEU: 45.81  (n=70)
+
+System 3 — Zero-Shot Bi-Aware
+  arabic       CER: 21.51%  WER: 31.87%  BLEU: 53.65  (n=6)
+  english      CER: None%  WER: None%  BLEU: None  (n=0)
+  bilingual    CER: None%  WER: None%  BLEU: None  (n=0)
+  all          CER: 21.51%  WER: 31.87%  BLEU: 53.65  (n=70)
+
+STEP 5 COMPLETE
+Open results/system_comparison.csv — copy into Tables 4, 5, 6 in Overleaf

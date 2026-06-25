@@ -1,0 +1,80 @@
+{
+  "System 1 \u2014 Raw OCR": {
+    "arabic": {
+      "cer": 23.06,
+      "wer": 38.46,
+      "bleu": 43.33,
+      "count": 6
+    },
+    "english": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "bilingual": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "all": {
+      "cer": 23.06,
+      "wer": 38.46,
+      "bleu": 43.33,
+      "count": 70
+    }
+  },
+  "System 2 \u2014 Zero-Shot Mono": {
+    "arabic": {
+      "cer": 33.92,
+      "wer": 40.66,
+      "bleu": 45.81,
+      "count": 6
+    },
+    "english": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "bilingual": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "all": {
+      "cer": 33.92,
+      "wer": 40.66,
+      "bleu": 45.81,
+      "count": 70
+    }
+  },
+  "System 3 \u2014 Zero-Shot Bi-Aware": {
+    "arabic": {
+      "cer": 21.51,
+      "wer": 31.87,
+      "bleu": 53.65,
+      "count": 6
+    },
+    "english": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "bilingual": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "all": {
+      "cer": 21.51,
+      "wer": 31.87,
+      "bleu": 53.65,
+      "count": 70
+    }
+  }
+}

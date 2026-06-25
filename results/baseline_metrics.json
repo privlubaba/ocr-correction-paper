@@ -1,0 +1,80 @@
+{
+  "Tesseract 5.0": {
+    "arabic": {
+      "cer": 7.41,
+      "wer": 14.37,
+      "bleu": 75.21,
+      "count": 21
+    },
+    "english": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "bilingual": {
+      "cer": 45.24,
+      "wer": 66.39,
+      "bleu": 12.69,
+      "count": 7
+    },
+    "all": {
+      "cer": 17.18,
+      "wer": 27.62,
+      "bleu": 60.82,
+      "count": 28
+    }
+  },
+  "EasyOCR 1.7": {
+    "arabic": {
+      "cer": 56.5,
+      "wer": 74.3,
+      "bleu": 51.35,
+      "count": 28
+    },
+    "english": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "bilingual": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "all": {
+      "cer": 56.5,
+      "wer": 74.3,
+      "bleu": 51.35,
+      "count": 28
+    }
+  },
+  "PaddleOCR PP-OCRv5": {
+    "arabic": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "english": {
+      "cer": 83.22,
+      "wer": 102.14,
+      "bleu": 0.0,
+      "count": 28
+    },
+    "bilingual": {
+      "cer": null,
+      "wer": null,
+      "bleu": null,
+      "count": 0
+    },
+    "all": {
+      "cer": 83.22,
+      "wer": 102.14,
+      "bleu": 0.0,
+      "count": 28
+    }
+  }
+}

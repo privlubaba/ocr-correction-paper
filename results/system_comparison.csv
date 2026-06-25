@@ -1,0 +1,13 @@
+System,Segment,CER%,WER%,BLEU,N samples
+System 1 — Raw OCR,arabic,23.06,38.46,43.33,6
+System 1 — Raw OCR,english,,,,0
+System 1 — Raw OCR,bilingual,,,,0
+System 1 — Raw OCR,all,23.06,38.46,43.33,70
+System 2 — Zero-Shot Mono,arabic,33.92,40.66,45.81,6
+System 2 — Zero-Shot Mono,english,,,,0
+System 2 — Zero-Shot Mono,bilingual,,,,0
+System 2 — Zero-Shot Mono,all,33.92,40.66,45.81,70
+System 3 — Zero-Shot Bi-Aware,arabic,21.51,31.87,53.65,6
+System 3 — Zero-Shot Bi-Aware,english,,,,0
+System 3 — Zero-Shot Bi-Aware,bilingual,,,,0
+System 3 — Zero-Shot Bi-Aware,all,21.51,31.87,53.65,70

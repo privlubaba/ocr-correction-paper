@@ -1,0 +1,1202 @@
+[
+  {
+    "index": 114,
+    "ground_truth": "وأنا منه بريئة وهو ذا هو قالت فجاءت إلى رسول الله صلى الله عليه وسلم فأسلمت قالت عائشة\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1136,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1144,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1730,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1281,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2596,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3240,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3720,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 663,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 668,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 199,
+    "ground_truth": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا السماء الدنيا فإذا رجل قاعد على\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3217,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1995,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3508,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 20,
+    "ground_truth": "عن النبي صلى الله عليه وسلم قال كانت بنو إسرائيل يغتسلون عراة ينظر بعضهم إلى بعض وكان\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 505,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3212,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2577,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1322,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 197,
+    "ground_truth": "الصفوف حتى إذا قام في مصلاه انتظرنا أن يكبر انصرف قال على مكانكم فمكثنا على هيئتنا\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 266,
+    "ground_truth": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالما حدثه أن عبد الله بن عمر يقول سمعت\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3388,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1057,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2457,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 218,
+    "ground_truth": "باب دلك المرأة نفسها إذا تطهرت من المحيض وكيف تغتسل وتأخذ فرصة ممسكة فتتبع أثر الدم\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2760,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3400,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3349,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 702,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3733,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 193,
+    "ground_truth": "عبد الله بن مالك بن بحينة قال مر النبي صلى الله عليه وسلم برجل قال وحدثني عبد الرحمن قال\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3185,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1414,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1298,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1782,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3156,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1047,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1968,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1969,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1332,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2993,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3725,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1916,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1464,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 545,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2242,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2339,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1267,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 19,
+    "ground_truth": "فشربت حتى إني لأرى الري يخرج في أظفاري ثم أعطيت فضلي عمر بن الخطاب قالوا فما أولته يا\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3383,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 371,
+    "ground_truth": "سلوني فبرك عمر على ركبتيه فقال رضينا بالله ربا وبالإسلام دينا وبمحمد صلى الله عليه وسلم\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 854,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2103,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2240,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3712,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 296,
+    "ground_truth": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أحدهما فبثثته وأما الآخر فلو بثثته قطع\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1708,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 3699,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 182,
+    "ground_truth": "فنزل إلى بطحان فتوضأ وصلى العصر بعد ما غابت الشمس ثم صلى المغرب بعدها\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3583,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1992,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1965,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3539,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 73,
+    "ground_truth": "يجلس حتى قال أين تحب أن أصلي من بيتك فأشار إليه من المكان الذي أحب أن يصلي فيه فقام\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2157,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3813,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2405,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2018,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2062,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 346,
+    "ground_truth": "النبي صلى الله عليه وسلم إذ نظر إلى القمر ليلة البدر فقال أما إنكم سترون ربكم كما ترون\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2650,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1639,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 426,
+    "ground_truth": "منه فلما خرج ركع ركعتين في قبل الكعبة وقال هذه القبلة\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3727,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1197,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2837,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1176,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 916,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 732,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 747,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3114,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3461,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2647,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2250,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1896,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2227,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1380,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1880,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2523,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1214,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1544,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 929,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 863,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2773,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1564,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 304,
+    "ground_truth": "فأجلساه إلى جنب أبي بكر قال فجعل أبو بكر يصلي وهو يأتم بصلاة النبي صلى الله عليه وسلم\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3413,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1363,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 259,
+    "ground_truth": "فلما وضع له المنبر سمعنا للجذع مثل أصوات العشار حتى نزل النبي صلى الله عليه وسلم فوضع\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2620,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1186,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3757,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2811,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 745,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2188,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3353,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2506,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 155,
+    "ground_truth": "بالمدينة وكانوا يصلون فيما بين أن يغيب الشفق إلى ثلث الليل الأول\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3288,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1709,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2239,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2416,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 3081,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2295,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 829,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3343,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3435,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2969,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3681,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1827,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 437,
+    "ground_truth": "على إثر سماء كانت من الليلة فلما انصرف النبي صلى الله عليه وسلم أقبل على الناس فقال هل\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1137,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1423,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2192,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 3668,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3673,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 557,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2911,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 55,
+    "ground_truth": "الخيمة ما هذا الذي يأتينا من قبلكم فإذا سعد يغذو جرحه دما فمات فيها\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 726,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1479,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2296,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1229,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 429,
+    "ground_truth": "ورحمته فذلك مؤمن بي وكافر بالكوكب وأما من قال بنوء كذا وكذا فذلك كافر بي ومؤمن\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1371,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 735,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3002,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1685,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1619,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 404,
+    "ground_truth": "فثري فأكل رسول الله صلى الله عليه وسلم وأكلنا ثم قام إلى المغرب فمضمض ومضمضنا ثم صلى ولم\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2026,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2695,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1221,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2047,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 144,
+    "ground_truth": "وسلم عندها في ليلتها فصلى النبي صلى الله عليه وسلم العشاء ثم جاء إلى منزله فصلى أربع\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1638,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 844,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 36,
+    "ground_truth": "أبي سعيد المقبري عن أبي هريرة عن النبي صلى الله عليه وسلم قال إن الدين يسر ولن يشاد\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3266,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2479,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2106,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3316,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 940,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 451,
+    "ground_truth": "رجال بصلاته فأصبح الناس فتحدثوا فاجتمع أكثر منهم فصلوا معه فأصبح الناس فتحدثوا فكثر\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2949,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 35,
+    "ground_truth": "نفرتهم وأيس من الإيمان قال ردوهم علي وقال إني قلت مقالتي آنفا أختبر بها شدتكم على\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 908,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1698,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2995,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1771,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2176,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 3048,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1009,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 730,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3601,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 835,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2075,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3363,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3561,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1677,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3841,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1819,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1439,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 3007,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 901,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 552,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1204,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3553,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3625,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3820,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 174,
+    "ground_truth": "ثوب عصب وقد رخص لنا عند الطهر إذا اغتسلت إحدانا من محيضها في نبذة من كست أظفار وكنا\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1631,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 934,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 1654,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 775,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 3336,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2909,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 950,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2398,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 3832,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 2716,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3201,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 119,
+    "ground_truth": "وسلم في حاجة فأجنبت فلم أجد الماء فتمرغت في الصعيد كما تمرغ الدابة فذكرت ذلك للنبي\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 3335,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2469,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1536,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 357,
+    "ground_truth": "أبيه عن عبد الله بن زيد قال أتى رسول الله صلى الله عليه وسلم فأخرجنا له ماء في تور من صفر\n",
+    "ocr_text": "n a o t o e e e e e e e i e e",
+    "language": "english"
+  },
+  {
+    "index": 1828,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2631,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  },
+  {
+    "index": 2501,
+    "ground_truth": "",
+    "ocr_text": "n a o t o e e e e e e e i e",
+    "language": "english"
+  }
+]

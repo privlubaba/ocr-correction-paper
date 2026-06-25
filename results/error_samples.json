@@ -1,0 +1,920 @@
+[
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "أبيه عن عبد الله بن زيد قال أتى رسول الله صلى الله",
+    "pred_snippet": "أيه عن عبد الله بن زيد قال ‎gl‏ رسول الله صلى الله",
+    "gt_char": "ب",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "الصفوف حتى إذا قام في مصلاه انتظرنا أن يكبر انصرف ",
+    "pred_snippet": "الصفوف حتى إذا قام في مصلاه ‎Spal Kgl LE‏ قال على ",
+    "gt_char": "ك",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "عن النبي صلى الله عليه وسلم قال كانت بنو إسرائيل ي",
+    "pred_snippet": "‎los‏ صلى اله عليم وسلرقال كانت ينو | ‎Jes ile Cli",
+    "gt_char": " ",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "حفظت من مرسول ‎bell‏ الله عليى وسلروعاءين ‎Lb‏ أحد",
+    "gt_char": "و",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "حفظت من مرسول ‎bell‏ الله عليى وسلروعاءين ‎Lb‏ أحد",
+    "gt_char": "ل",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "سلوني فبرك عمر على ركبتيه فقال رضينا بالله ربا وبا",
+    "pred_snippet": "سلونى ‎poo Id‏ على ركبتيه فقال رضينا بالله ريا وبا",
+    "gt_char": "م",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "‎apd‏ بن شهاي وأنا أسمع ‎asaly‏ أن ‎zany‏ يخيرة أن",
+    "gt_char": "ي",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "الصفوف حتى إذا قام في مصلاه انتظرنا أن يكبر انصرف ",
+    "pred_snippet": "الصفوف حتى إذا قام في مصلاه ‎Spal Kgl LE‏ قال على ",
+    "gt_char": " ",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "نفرتهم وأيس من الإيمان قال ردوهم علي وقال إني قلت ",
+    "pred_snippet": "‎Gly oye‏ من ‎SLM‏ قال ردوهم علي وقال إني قلت ‎Lal",
+    "gt_char": "ي",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "الصفوف حتى إذا قام في مصلاه انتظرنا أن يكبر انصرف ",
+    "pred_snippet": "الصفوف حتى إذا قام في مصلاه ‎Spal Kgl LE‏ قال على ",
+    "gt_char": "ر",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "وسلم في حاجة فأجنبت فلم أجد الماء فتمرغت في الصعيد",
+    "pred_snippet": "وسلو ‎dale go‏ فأجنبت ‎aly‏ أجد الماء فتفرفت ‎go‏ ",
+    "gt_char": "ا",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "على إثر سماء كانت من الليلة فلما انصرف النبي صلى ا",
+    "pred_snippet": "على إثى سما كانت ‎Je glo ol Lb alll‏ انه عليم ‎Jos",
+    "gt_char": " ",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "عن النبي صلى الله عليه وسلم قال كانت بنو إسرائيل ي",
+    "pred_snippet": "‎los‏ صلى اله عليم وسلرقال كانت ينو | ‎Jes ile Cli",
+    "gt_char": "ه",
+    "pred_char": "م",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "عن النبي صلى الله عليه وسلم قال كانت بنو إسرائيل ي",
+    "pred_snippet": "‎los‏ صلى اله عليم وسلرقال كانت ينو | ‎Jes ile Cli",
+    "gt_char": "ي",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "الصفوف حتى إذا قام في مصلاه انتظرنا أن يكبر انصرف ",
+    "pred_snippet": "الصفوف حتى إذا قام في مصلاه ‎Spal Kgl LE‏ قال على ",
+    "gt_char": "",
+    "pred_char": "g",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "سلوني فبرك عمر على ركبتيه فقال رضينا بالله ربا وبا",
+    "pred_snippet": "سلونى ‎poo Id‏ على ركبتيه فقال رضينا بالله ريا وبا",
+    "gt_char": "",
+    "pred_char": "‎",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "حفظت من مرسول ‎bell‏ الله عليى وسلروعاءين ‎Lb‏ أحد",
+    "gt_char": "",
+    "pred_char": "‎",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "رجال بصلاته فأصبح الناس فتحدثوا فاجتمع أكثر منهم ف",
+    "pred_snippet": "‎Jb,‏ بصلاته فأصبح ‎wll‏ فتحدثوا فاجتمع أكثر منهم ",
+    "gt_char": "",
+    "pred_char": "‎",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "وسلم في حاجة فأجنبت فلم أجد الماء فتمرغت في الصعيد",
+    "pred_snippet": "وسلو ‎dale go‏ فأجنبت ‎aly‏ أجد الماء فتفرفت ‎go‏ ",
+    "gt_char": "",
+    "pred_char": "ف",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "عن النبي صلى الله عليه وسلم قال كانت بنو إسرائيل ي",
+    "pred_snippet": "‎los‏ صلى اله عليم وسلرقال كانت ينو | ‎Jes ile Cli",
+    "gt_char": "ل",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "نفرتهم وأيس من الإيمان قال ردوهم علي وقال إني قلت ",
+    "pred_snippet": "‎Gly oye‏ من ‎SLM‏ قال ردوهم علي وقال إني قلت ‎Lal",
+    "gt_char": "ف",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "باب دلك المرأة نفسها إذا تطهرت من المحيض وكيف تغتس",
+    "pred_snippet": "باب دلك المرأة نفسها إذا تطهرت من المحيض وكيف تغتس",
+    "gt_char": "",
+    "pred_char": ")",
+    "language": "arabic",
+    "category": "punctuation_artifact"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "على إثر سماء كانت من الليلة فلما انصرف النبي صلى ا",
+    "pred_snippet": "على إثى سما كانت ‎Je glo ol Lb alll‏ انه عليم ‎Jos",
+    "gt_char": "ن",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "سلوني فبرك عمر على ركبتيه فقال رضينا بالله ربا وبا",
+    "pred_snippet": "سلونى ‎poo Id‏ على ركبتيه فقال رضينا بالله ريا وبا",
+    "gt_char": "",
+    "pred_char": "o",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "على إثر سماء كانت من الليلة فلما انصرف النبي صلى ا",
+    "pred_snippet": "على إثى سما كانت ‎Je glo ol Lb alll‏ انه عليم ‎Jos",
+    "gt_char": "",
+    "pred_char": "‏",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "وسلم في حاجة فأجنبت فلم أجد الماء فتمرغت في الصعيد",
+    "pred_snippet": "وسلو ‎dale go‏ فأجنبت ‎aly‏ أجد الماء فتفرفت ‎go‏ ",
+    "gt_char": "ح",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "حفظت من مرسول ‎bell‏ الله عليى وسلروعاءين ‎Lb‏ أحد",
+    "gt_char": "ا",
+    "pred_char": "",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "وأنا منه بريئة وهو ذا هو قالت فجاءت إلى رسول الله ",
+    "pred_snippet": "‎Ul;‏ منه ‎dy‏ وهو ذا هو قالت فجاءت إلى رسول الله ",
+    "gt_char": "",
+    "pred_char": "l",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "‎apd‏ بن شهاي وأنا أسمع ‎asaly‏ أن ‎zany‏ يخيرة أن",
+    "gt_char": "",
+    "pred_char": "‏",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "النبي صلى الله عليه وسلم إذ نظر إلى القمر ليلة الب",
+    "pred_snippet": "النبي صلى الله عليه ‎ploy‏ إن نظر إلى القمر ليلة ا",
+    "gt_char": "",
+    "pred_char": "o",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "‎apd‏ بن شهاي وأنا أسمع ‎asaly‏ أن ‎zany‏ يخيرة أن",
+    "gt_char": "",
+    "pred_char": "z",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "سلوني فبرك عمر على ركبتيه فقال رضينا بالله ربا وبا",
+    "pred_snippet": "سلونى ‎poo Id‏ على ركبتيه فقال رضينا بالله ريا وبا",
+    "gt_char": "ب",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "النبي صلى الله عليه وسلم إذ نظر إلى القمر ليلة الب",
+    "pred_snippet": "النبي صلى الله عليه ‎ploy‏ إن نظر إلى القمر ليلة ا",
+    "gt_char": "م",
+    "pred_char": "‎",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "Tesseract 5.0",
+    "gt_snippet": "الصفوف حتى إذا قام في مصلاه انتظرنا أن يكبر انصرف ",
+    "pred_snippet": "الصفوف حتى إذا قام في مصلاه ‎Spal Kgl LE‏ قال على ",
+    "gt_char": "",
+    "pred_char": "K",
+    "language": "bilingual",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "وسلم عندها في ليلتها فصلى النبي صلى الله عليه وسلم",
+    "pred_snippet": "فصلى صلى الله عليه وسلم العشاء ثم جاء إلى ليلتها ف",
+    "gt_char": "",
+    "pred_char": "د",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "سمعق يقول شهاب وأنا أسمع يأمره أن يجمع يذبره أن سا",
+    "gt_char": "و",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا ال",
+    "pred_snippet": "على قاعد فلما فتح علونا السماء الدنيا فإذا عليه وس",
+    "gt_char": "ي",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "نفرتهم وأيس من الإيمان قال ردوهم علي وقال إني قلت ",
+    "pred_snippet": "_ بها شدتكم نفرتهم وأس من الإيمان قال ردوهم علي وق",
+    "gt_char": "",
+    "pred_char": "_",
+    "language": "arabic",
+    "category": "punctuation_artifact"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فنزل إلى بطحان فتوضأ وصلى العصر بعد ما غابت الشمس ",
+    "pred_snippet": "ما غابت الشمس ثه صلى المغرب لعد فنزل إلى بطحان فتو",
+    "gt_char": "س",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "فلوبشد قطع الذ عليد وسلمروعاءين فأما أحدهها فبشد و",
+    "gt_char": "ث",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "فلوبشد قطع الذ عليد وسلمروعاءين فأما أحدهها فبشد و",
+    "gt_char": "ل",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "عبد الله بن مالك بن بحينة قال مر النبي صلى الله عل",
+    "pred_snippet": "صلى الله عليه وسلم برجل قال وحدثني عبد الرحمن قال ",
+    "gt_char": "",
+    "pred_char": "ه",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "رجال بصلاته فأصبح الناس فتحدثوا فاجتمع أكثر منهم ف",
+    "pred_snippet": "فتحدثوا فكثر فتحدثوا فاجتمع أكثر منهه فصلوا معه فأ",
+    "gt_char": "ح",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "سمعق يقول شهاب وأنا أسمع يأمره أن يجمع يذبره أن سا",
+    "gt_char": "",
+    "pred_char": "ق",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "أبي سعيد المقبري عن أبي هريرة عن النبي صلى الله عل",
+    "pred_snippet": "يسر ولن يثاد صلى الله عليه وسلم قال إن ي عن أبي هر",
+    "gt_char": "",
+    "pred_char": "ن",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "رجال بصلاته فأصبح الناس فتحدثوا فاجتمع أكثر منهم ف",
+    "pred_snippet": "فتحدثوا فكثر فتحدثوا فاجتمع أكثر منهه فصلوا معه فأ",
+    "gt_char": "ث",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "الخيمة ما هذا الذي يأتينا من قبلكم فإذا سعد يغذو ج",
+    "pred_snippet": "يغذو جرحه دما فمات فيها سعد فاذا الخيمة ما هذا الذ",
+    "gt_char": "ذ",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "عن النبي صلى الله عليه وسلم قال كانت بنو إسرائيل ي",
+    "pred_snippet": "إسرائي يغنسلون عراة ينظر بعضهم إلى بعض وكان اندد ع",
+    "gt_char": "",
+    "pred_char": "ى",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فثري فأكل رسول الله صلى الله عليه وسلم وأكلنا ثم ق",
+    "pred_snippet": "صلى ولم ب فمضمض ومضمضنا قام إلى رسول الله صلى الله",
+    "gt_char": "",
+    "pred_char": "ض",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فلما وضع له المنبر سمعنا للجذع مثل أصوات العشار حت",
+    "pred_snippet": "النبى صلى الله عليه وسله فوضع العشار حتى مثل سمعنا",
+    "gt_char": "ر",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا ال",
+    "pred_snippet": "على قاعد فلما فتح علونا السماء الدنيا فإذا عليه وس",
+    "gt_char": "",
+    "pred_char": "ل",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا ال",
+    "pred_snippet": "على قاعد فلما فتح علونا السماء الدنيا فإذا عليه وس",
+    "gt_char": "",
+    "pred_char": "ه",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "الصفوف حتى إذا قام في مصلاه انتظرنا أن يكبر انصرف ",
+    "pred_snippet": "فمكثنا على الصفوف حتى إذا قام في مصلاه انتظرنا أن ",
+    "gt_char": "ف",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "فلوبشد قطع الذ عليد وسلمروعاءين فأما أحدهها فبشد و",
+    "gt_char": " ",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "فلوبشد قطع الذ عليد وسلمروعاءين فأما أحدهها فبشد و",
+    "gt_char": "",
+    "pred_char": " ",
+    "language": "arabic",
+    "category": "word_segmentation"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "على إثر سماء كانت من الليلة فلما انصرف النبي صلى ا",
+    "pred_snippet": "فقال هل انذا عليد وسلم اقبل على  إثر سهاء كانت من ",
+    "gt_char": "",
+    "pred_char": " ",
+    "language": "arabic",
+    "category": "word_segmentation"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فثري فأكل رسول الله صلى الله عليه وسلم وأكلنا ثم ق",
+    "pred_snippet": "صلى ولم ب فمضمض ومضمضنا قام إلى رسول الله صلى الله",
+    "gt_char": "ق",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا ال",
+    "pred_snippet": "على قاعد فلما فتح علونا السماء الدنيا فإذا عليه وس",
+    "gt_char": " ",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "ورحمته فذلك مؤمن بي وكافر بالكوكب وأما من قال بنوء",
+    "pred_snippet": "ومؤمن وكافر بالكوحب وأما عن تال بنوء كذا وكذا فذك ",
+    "gt_char": "ت",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "سلوني فبرك عمر على ركبتيه فقال رضينا بالله ربا وبا",
+    "pred_snippet": "ركبتيه فقال رضينا بالله ربا وبالاسلام دينا وبمحمد ",
+    "gt_char": "ر",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "رجال بصلاته فأصبح الناس فتحدثوا فاجتمع أكثر منهم ف",
+    "pred_snippet": "فتحدثوا فكثر فتحدثوا فاجتمع أكثر منهه فصلوا معه فأ",
+    "gt_char": "ح",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "وسلم عندها في ليلتها فصلى النبي صلى الله عليه وسلم",
+    "pred_snippet": "فصلى صلى الله عليه وسلم العشاء ثم جاء إلى ليلتها ف",
+    "gt_char": "ر",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "رجال بصلاته فأصبح الناس فتحدثوا فاجتمع أكثر منهم ف",
+    "pred_snippet": "فتحدثوا فكثر فتحدثوا فاجتمع أكثر منهه فصلوا معه فأ",
+    "gt_char": "",
+    "pred_char": "ع",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فلما وضع له المنبر سمعنا للجذع مثل أصوات العشار حت",
+    "pred_snippet": "النبى صلى الله عليه وسله فوضع العشار حتى مثل سمعنا",
+    "gt_char": "ا",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "فلوبشد قطع الذ عليد وسلمروعاءين فأما أحدهها فبشد و",
+    "gt_char": "ل",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فلما وضع له المنبر سمعنا للجذع مثل أصوات العشار حت",
+    "pred_snippet": "النبى صلى الله عليه وسله فوضع العشار حتى مثل سمعنا",
+    "gt_char": "",
+    "pred_char": "م",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فثري فأكل رسول الله صلى الله عليه وسلم وأكلنا ثم ق",
+    "pred_snippet": "صلى ولم ب فمضمض ومضمضنا قام إلى رسول الله صلى الله",
+    "gt_char": "",
+    "pred_char": "م",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "EasyOCR 1.7",
+    "gt_snippet": "فنزل إلى بطحان فتوضأ وصلى العصر بعد ما غابت الشمس ",
+    "pred_snippet": "ما غابت الشمس ثه صلى المغرب لعد فنزل إلى بطحان فتو",
+    "gt_char": "ل",
+    "pred_char": "",
+    "language": "arabic",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "باب دلك المرأة نفسها إذا تطهرت من المحيض وكيف تغتس",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "",
+    "pred_char": "e",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا ال",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "",
+    "pred_char": "t",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "منه فلما خرج ركع ركعتين في قبل الكعبة وقال هذه الق",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ي",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "يجلس حتى قال أين تحب أن أصلي من بيتك فأشار إليه من",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ي",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فنزل إلى بطحان فتوضأ وصلى العصر بعد ما غابت الشمس ",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "",
+    "pred_char": "i",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "عبد الله بن مالك بن بحينة قال مر النبي صلى الله عل",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ا",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "م",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "وسلم في حاجة فأجنبت فلم أجد الماء فتمرغت في الصعيد",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ي",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "س",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فثري فأكل رسول الله صلى الله عليه وسلم وأكلنا ثم ق",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ل",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا ال",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ع",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا ال",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ل",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "س",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فنزل إلى بطحان فتوضأ وصلى العصر بعد ما غابت الشمس ",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ا",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "يجلس حتى قال أين تحب أن أصلي من بيتك فأشار إليه من",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ن",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "ثوب عصب وقد رخص لنا عند الطهر إذا اغتسلت إحدانا من",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "و",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "عليه وسلم فقال أرسل إليه قال نعم فلما فتح علونا ال",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "إ",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "أبيه عن عبد الله بن زيد قال أتى رسول الله صلى الله",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "خ",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "حفظت من رسول الله صلى الله عليه وسلم وعاءين فأما أ",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ف",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "وسلم في حاجة فأجنبت فلم أجد الماء فتمرغت في الصعيد",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ب",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فثري فأكل رسول الله صلى الله عليه وسلم وأكلنا ثم ق",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ا",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فنزل إلى بطحان فتوضأ وصلى العصر بعد ما غابت الشمس ",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ا",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "أبي سعيد المقبري عن أبي هريرة عن النبي صلى الله عل",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "",
+    "pred_char": "e",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "منه فلما خرج ركع ركعتين في قبل الكعبة وقال هذه الق",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "و",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "وأنا منه بريئة وهو ذا هو قالت فجاءت إلى رسول الله ",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ق",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فشربت حتى إني لأرى الري يخرج في أظفاري ثم أعطيت فض",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ب",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "وسلم عندها في ليلتها فصلى النبي صلى الله عليه وسلم",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "و",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "بالمدينة وكانوا يصلون فيما بين أن يغيب الشفق إلى ث",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ا",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "منه فلما خرج ركع ركعتين في قبل الكعبة وقال هذه الق",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "",
+    "pred_char": "e",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فشربت حتى إني لأرى الري يخرج في أظفاري ثم أعطيت فض",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "م",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فنزل إلى بطحان فتوضأ وصلى العصر بعد ما غابت الشمس ",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ل",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "بالمدينة وكانوا يصلون فيما بين أن يغيب الشفق إلى ث",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "ق",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "س",
+    "pred_char": "",
+    "language": "english",
+    "category": "char_substitution"
+  },
+  {
+    "engine": "PaddleOCR PP-OCRv5",
+    "gt_snippet": "فكتب بن شهاب وأنا أسمع يأمره أن يجمع يخبره أن سالم",
+    "pred_snippet": "n a o t o e e e e e e e i e e",
+    "gt_char": "",
+    "pred_char": "e",
+    "language": "english",
+    "category": "char_substitution"
+  }
+]

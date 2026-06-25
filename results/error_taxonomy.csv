@@ -1,0 +1,7 @@
+Error Category,Tesseract %,EasyOCR %,PaddleOCR %
+Char Substitution,97.1,91.2,100.0
+Diacritic Loss,0.0,0.0,0.0
+Word Segmentation,0.0,5.9,0.0
+Numeral Confusion,0.0,0.0,0.0
+Script Boundary,0.0,0.0,0.0
+Punctuation Artifact,2.9,2.9,0.0
